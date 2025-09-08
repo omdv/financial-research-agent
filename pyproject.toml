@@ -70,6 +70,7 @@ lint.select = [
     "ALL"
 ]
 lint.ignore = [
+    "BLE001",
     "ANN401",
     "B023",
     "UP006",
